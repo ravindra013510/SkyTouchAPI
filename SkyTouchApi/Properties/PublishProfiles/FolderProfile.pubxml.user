@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+https://go.microsoft.com/fwlink/?LinkID=208121.
+-->
+<Project>
+  <PropertyGroup>
+    <_PublishTargetUrl>D:\Ravindra\IISWebServer\API</_PublishTargetUrl>
+    <History>True|2025-09-20T08:03:11.5929935Z;True|2025-09-20T12:19:15.0263724+05:30;True|2025-09-20T12:11:32.8307481+05:30;True|2025-09-20T11:59:01.6719258+05:30;True|2025-09-20T08:12:31.3613461+05:30;</History>
+    <LastFailureDetails />
+    <TimeStampOfAssociatedLegacyPublishXmlFile />
+  </PropertyGroup>
+  <ItemGroup>
+    <DestinationConnectionStrings Include="SchoolDbConnection">
+      <Value>Server=.%3bDatabase=WebApiSchoolDB%3bIntegrated Security=True%3b</Value>
+    </DestinationConnectionStrings>
+  </ItemGroup>
+</Project>
