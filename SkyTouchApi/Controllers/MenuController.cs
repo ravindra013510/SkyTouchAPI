@@ -1,4 +1,5 @@
-﻿using Microsoft.AspNetCore.Mvc;
+﻿using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Mvc;
 using Newtonsoft.Json;
 using SkyTouchApi.Interfaces;
 using SkyTouchApi.Models;
@@ -7,6 +8,7 @@ using System.Data.SqlClient;
 
 namespace SkyTouchApi.Controllers
 {
+    [Authorize]
     [ApiController]   // ✅ marks this as API
     [Route("api/[controller]/[action]")]
     public class MenuController : ControllerBase
@@ -26,6 +28,8 @@ namespace SkyTouchApi.Controllers
             int result = _repo.DeleteMenu(id_menu); 
             return Ok(new { Result = result });
         }
+
+        [Authorize]
         [HttpGet]
         public IActionResult GetMenuList()
         {
@@ -33,6 +37,7 @@ namespace SkyTouchApi.Controllers
             string json = JsonConvert.SerializeObject(dt);
             return Ok(json);
         }
+        [Authorize]
         [HttpPost]
         public IActionResult GetMenu([FromBody] menu menuObj)
         {
@@ -84,7 +89,7 @@ namespace SkyTouchApi.Controllers
 
 
         }
-
+        [Authorize]
         [HttpPost]
         public IActionResult TestAPI()
         {
@@ -94,6 +99,7 @@ namespace SkyTouchApi.Controllers
 
 
         }
+        [Authorize]
         [HttpPost]
         public IActionResult GetParentMenu([FromBody] menu menuObj)
         { 
@@ -101,7 +107,7 @@ namespace SkyTouchApi.Controllers
             string json = JsonConvert.SerializeObject(dt);
             return Ok(json);
         }
-
+        [Authorize]
         [HttpPost]
         public IActionResult AddMenu([FromBody] menu menuObj)
         { 

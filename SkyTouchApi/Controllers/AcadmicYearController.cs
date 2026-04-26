@@ -1,4 +1,5 @@
-﻿using Microsoft.AspNetCore.Http;
+﻿using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 using Newtonsoft.Json;
 using SkyTouchApi.DAL;
@@ -8,7 +9,7 @@ using System.Data.SqlClient;
 
 namespace SkyTouchApi.Controllers
 {
-
+    [Authorize]
     [Route("api/[controller]/[action]")]
     [ApiController]
     public class AcadmicYearController : ControllerBase
@@ -24,9 +25,13 @@ namespace SkyTouchApi.Controllers
         public IActionResult GetAcademicYearList()
         {
 
-            var dt = _academicYearRepo.GetAcadmicYear();
+           /* var dt = _academicYearRepo.GetAcadmicYear();
             string json = JsonConvert.SerializeObject(dt);
-            return Ok(json);
+            return Ok(json);*/
+
+            var result = _academicYearRepo.GetAcademicYear();
+            return Ok(result);
+
 
 
             /* DAL_AcademicYear objDL = new DAL_AcademicYear();

@@ -1,7 +1,7 @@
 ﻿using SkyTouchApi.Interfaces;
 using SkyTouchApi.Models;
 using System.Data;
-using System.Data.SqlClient;
+using Microsoft.Data.SqlClient;
 
 namespace SkyTouchApi.DAL
 {
@@ -12,6 +12,30 @@ namespace SkyTouchApi.DAL
         {
             _dbHelper = dbHelper;
         }
+
+        public List<AcademicYear> GetAcademicYear()
+        {
+            var list = new List<AcademicYear>();
+
+            SqlParameter[] parameters = new SqlParameter[] { };
+
+            var dt = _dbHelper.ExecuteStoredProcedure("sp_Get_Acadmic_year", parameters);
+
+            foreach (DataRow row in dt.Rows)
+            {
+                list.Add(new AcademicYear
+                {
+                    id_academic = Convert.ToInt32(row["id_acadmic"]),
+                    academicyear = row["year"].ToString(),
+                    institute_name = row["s_name"].ToString(),
+                    institute_address = row["address"].ToString()
+                });
+            }
+
+            return list;
+        }
+
+
         public DataTable GetAcadmicYear()
         {
 
@@ -22,6 +46,8 @@ namespace SkyTouchApi.DAL
             var dt = _dbHelper.ExecuteStoredProcedure("sp_Get_Acadmic_year", parameters);
             return dt;
         }
+
+        
         public int AddAcadmicYear(AcademicYear Objjson)
         {
             SqlParameter[] parameters = new SqlParameter[]
