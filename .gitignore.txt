@@ -1,0 +1,15 @@
+# Visual Studio
+.vs/
+bin/
+obj/
+
+# User files
+*.user
+*.suo
+
+# Angular
+node_modules/
+dist/
+
+# Logs
+*.log

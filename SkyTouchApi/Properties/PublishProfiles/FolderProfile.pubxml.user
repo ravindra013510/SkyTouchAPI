@@ -4,8 +4,8 @@ https://go.microsoft.com/fwlink/?LinkID=208121.
 -->
 <Project>
   <PropertyGroup>
-    <_PublishTargetUrl>D:\Ravindra\IISWebServer\API</_PublishTargetUrl>
-    <History>True|2025-09-20T08:03:11.5929935Z;True|2025-09-20T12:19:15.0263724+05:30;True|2025-09-20T12:11:32.8307481+05:30;True|2025-09-20T11:59:01.6719258+05:30;True|2025-09-20T08:12:31.3613461+05:30;</History>
+    <_PublishTargetUrl>D:\Ravindra\Publish\DotNetAPI\SkyTouchSchool</_PublishTargetUrl>
+    <History>True|2026-03-28T06:36:49.6597947Z||;True|2026-03-28T11:03:16.6003416+05:30||;False|2026-03-28T11:00:17.5316067+05:30||;False|2026-03-28T10:58:59.6517300+05:30||;True|2025-09-20T13:33:11.5929935+05:30||;True|2025-09-20T12:19:15.0263724+05:30||;True|2025-09-20T12:11:32.8307481+05:30||;True|2025-09-20T11:59:01.6719258+05:30||;True|2025-09-20T08:12:31.3613461+05:30||;</History>
     <LastFailureDetails />
     <TimeStampOfAssociatedLegacyPublishXmlFile />
   </PropertyGroup>

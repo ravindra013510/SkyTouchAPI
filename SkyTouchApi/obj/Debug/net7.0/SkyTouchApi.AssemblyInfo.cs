@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SkyTouchApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9d650e4933779d09dba3c064e863a313995c683c")]
 [assembly: System.Reflection.AssemblyProductAttribute("SkyTouchApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SkyTouchApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

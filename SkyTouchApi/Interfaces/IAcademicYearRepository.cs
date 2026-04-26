@@ -5,7 +5,8 @@ namespace SkyTouchApi.Interfaces
 {
     public interface IAcademicYearRepository
     {
-        DataTable GetAcadmicYear();
+       // DataTable GetAcadmicYear();
+        List<AcademicYear> GetAcademicYear();
         int AddAcadmicYear(AcademicYear obj);
     }
 }

@@ -1,0 +1,323 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Ravindra\\SkyTouchApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{629AA393-E543-4314-BBC8-A4973CB39A41}|SkyTouchApi\\SkyTouchApi.csproj|d:\\ravindra\\skytouchapi\\skytouchapi\\dal\\dal_section.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{629AA393-E543-4314-BBC8-A4973CB39A41}|SkyTouchApi\\SkyTouchApi.csproj|solutionrelative:skytouchapi\\dal\\dal_section.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{629AA393-E543-4314-BBC8-A4973CB39A41}|SkyTouchApi\\SkyTouchApi.csproj|d:\\ravindra\\skytouchapi\\skytouchapi\\controllers\\sectioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{629AA393-E543-4314-BBC8-A4973CB39A41}|SkyTouchApi\\SkyTouchApi.csproj|solutionrelative:skytouchapi\\controllers\\sectioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{629AA393-E543-4314-BBC8-A4973CB39A41}|SkyTouchApi\\SkyTouchApi.csproj|d:\\ravindra\\skytouchapi\\skytouchapi\\models\\section.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{629AA393-E543-4314-BBC8-A4973CB39A41}|SkyTouchApi\\SkyTouchApi.csproj|solutionrelative:skytouchapi\\models\\section.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{629AA393-E543-4314-BBC8-A4973CB39A41}|SkyTouchApi\\SkyTouchApi.csproj|d:\\ravindra\\skytouchapi\\skytouchapi\\dal\\dal_student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{629AA393-E543-4314-BBC8-A4973CB39A41}|SkyTouchApi\\SkyTouchApi.csproj|solutionrelative:skytouchapi\\dal\\dal_student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{629AA393-E543-4314-BBC8-A4973CB39A41}|SkyTouchApi\\SkyTouchApi.csproj|d:\\ravindra\\skytouchapi\\skytouchapi\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{629AA393-E543-4314-BBC8-A4973CB39A41}|SkyTouchApi\\SkyTouchApi.csproj|solutionrelative:skytouchapi\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{629AA393-E543-4314-BBC8-A4973CB39A41}|SkyTouchApi\\SkyTouchApi.csproj|d:\\ravindra\\skytouchapi\\skytouchapi\\interfaces\\isectionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{629AA393-E543-4314-BBC8-A4973CB39A41}|SkyTouchApi\\SkyTouchApi.csproj|solutionrelative:skytouchapi\\interfaces\\isectionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{629AA393-E543-4314-BBC8-A4973CB39A41}|SkyTouchApi\\SkyTouchApi.csproj|d:\\ravindra\\skytouchapi\\skytouchapi\\interfaces\\istudentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{629AA393-E543-4314-BBC8-A4973CB39A41}|SkyTouchApi\\SkyTouchApi.csproj|solutionrelative:skytouchapi\\interfaces\\istudentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{629AA393-E543-4314-BBC8-A4973CB39A41}|SkyTouchApi\\SkyTouchApi.csproj|d:\\ravindra\\skytouchapi\\skytouchapi\\models\\dbhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{629AA393-E543-4314-BBC8-A4973CB39A41}|SkyTouchApi\\SkyTouchApi.csproj|solutionrelative:skytouchapi\\models\\dbhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{629AA393-E543-4314-BBC8-A4973CB39A41}|SkyTouchApi\\SkyTouchApi.csproj|d:\\ravindra\\skytouchapi\\skytouchapi\\dal\\dal_academicyear.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{629AA393-E543-4314-BBC8-A4973CB39A41}|SkyTouchApi\\SkyTouchApi.csproj|solutionrelative:skytouchapi\\dal\\dal_academicyear.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{629AA393-E543-4314-BBC8-A4973CB39A41}|SkyTouchApi\\SkyTouchApi.csproj|d:\\ravindra\\skytouchapi\\skytouchapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{629AA393-E543-4314-BBC8-A4973CB39A41}|SkyTouchApi\\SkyTouchApi.csproj|solutionrelative:skytouchapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{629AA393-E543-4314-BBC8-A4973CB39A41}|SkyTouchApi\\SkyTouchApi.csproj|d:\\ravindra\\skytouchapi\\skytouchapi\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{629AA393-E543-4314-BBC8-A4973CB39A41}|SkyTouchApi\\SkyTouchApi.csproj|solutionrelative:skytouchapi\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{629AA393-E543-4314-BBC8-A4973CB39A41}|SkyTouchApi\\SkyTouchApi.csproj|d:\\ravindra\\skytouchapi\\skytouchapi\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{629AA393-E543-4314-BBC8-A4973CB39A41}|SkyTouchApi\\SkyTouchApi.csproj|solutionrelative:skytouchapi\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{629AA393-E543-4314-BBC8-A4973CB39A41}|SkyTouchApi\\SkyTouchApi.csproj|d:\\ravindra\\skytouchapi\\skytouchapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{629AA393-E543-4314-BBC8-A4973CB39A41}|SkyTouchApi\\SkyTouchApi.csproj|solutionrelative:skytouchapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{629AA393-E543-4314-BBC8-A4973CB39A41}|SkyTouchApi\\SkyTouchApi.csproj|d:\\ravindra\\skytouchapi\\skytouchapi\\dal\\dal_menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{629AA393-E543-4314-BBC8-A4973CB39A41}|SkyTouchApi\\SkyTouchApi.csproj|solutionrelative:skytouchapi\\dal\\dal_menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{629AA393-E543-4314-BBC8-A4973CB39A41}|SkyTouchApi\\SkyTouchApi.csproj|d:\\ravindra\\skytouchapi\\skytouchapi\\models\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{629AA393-E543-4314-BBC8-A4973CB39A41}|SkyTouchApi\\SkyTouchApi.csproj|solutionrelative:skytouchapi\\models\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{629AA393-E543-4314-BBC8-A4973CB39A41}|SkyTouchApi\\SkyTouchApi.csproj|d:\\ravindra\\skytouchapi\\skytouchapi\\controllers\\menucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{629AA393-E543-4314-BBC8-A4973CB39A41}|SkyTouchApi\\SkyTouchApi.csproj|solutionrelative:skytouchapi\\controllers\\menucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{629AA393-E543-4314-BBC8-A4973CB39A41}|SkyTouchApi\\SkyTouchApi.csproj|d:\\ravindra\\skytouchapi\\skytouchapi\\models\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{629AA393-E543-4314-BBC8-A4973CB39A41}|SkyTouchApi\\SkyTouchApi.csproj|solutionrelative:skytouchapi\\models\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{629AA393-E543-4314-BBC8-A4973CB39A41}|SkyTouchApi\\SkyTouchApi.csproj|d:\\ravindra\\skytouchapi\\skytouchapi\\models\\academicyear.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{629AA393-E543-4314-BBC8-A4973CB39A41}|SkyTouchApi\\SkyTouchApi.csproj|solutionrelative:skytouchapi\\models\\academicyear.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "D:\\Ravindra\\SkyTouchApi\\SkyTouchApi\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "SkyTouchApi\\Controllers\\StudentController.cs",
+              "ToolTip": "D:\\Ravindra\\SkyTouchApi\\SkyTouchApi\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "SkyTouchApi\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T16:15:07.535Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IStudentRepository.cs",
+              "DocumentMoniker": "D:\\Ravindra\\SkyTouchApi\\SkyTouchApi\\Interfaces\\IStudentRepository.cs",
+              "RelativeDocumentMoniker": "SkyTouchApi\\Interfaces\\IStudentRepository.cs",
+              "ToolTip": "D:\\Ravindra\\SkyTouchApi\\SkyTouchApi\\Interfaces\\IStudentRepository.cs",
+              "RelativeToolTip": "SkyTouchApi\\Interfaces\\IStudentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T07:39:48.551Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DAL_Student.cs",
+              "DocumentMoniker": "D:\\Ravindra\\SkyTouchApi\\SkyTouchApi\\DAL\\DAL_Student.cs",
+              "RelativeDocumentMoniker": "SkyTouchApi\\DAL\\DAL_Student.cs",
+              "ToolTip": "D:\\Ravindra\\SkyTouchApi\\SkyTouchApi\\DAL\\DAL_Student.cs",
+              "RelativeToolTip": "SkyTouchApi\\DAL\\DAL_Student.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAowEAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T07:45:07.056Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SectionController.cs",
+              "DocumentMoniker": "D:\\Ravindra\\SkyTouchApi\\SkyTouchApi\\Controllers\\SectionController.cs",
+              "RelativeDocumentMoniker": "SkyTouchApi\\Controllers\\SectionController.cs",
+              "ToolTip": "D:\\Ravindra\\SkyTouchApi\\SkyTouchApi\\Controllers\\SectionController.cs",
+              "RelativeToolTip": "SkyTouchApi\\Controllers\\SectionController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABIAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T13:45:38.97Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DAL_AcademicYear.cs",
+              "DocumentMoniker": "D:\\Ravindra\\SkyTouchApi\\SkyTouchApi\\DAL\\DAL_AcademicYear.cs",
+              "RelativeDocumentMoniker": "SkyTouchApi\\DAL\\DAL_AcademicYear.cs",
+              "ToolTip": "D:\\Ravindra\\SkyTouchApi\\SkyTouchApi\\DAL\\DAL_AcademicYear.cs",
+              "RelativeToolTip": "SkyTouchApi\\DAL\\DAL_AcademicYear.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T13:44:40.955Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Ravindra\\SkyTouchApi\\SkyTouchApi\\Program.cs",
+              "RelativeDocumentMoniker": "SkyTouchApi\\Program.cs",
+              "ToolTip": "D:\\Ravindra\\SkyTouchApi\\SkyTouchApi\\Program.cs",
+              "RelativeToolTip": "SkyTouchApi\\Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACYAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T13:29:32.016Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DAL_Section.cs",
+              "DocumentMoniker": "D:\\Ravindra\\SkyTouchApi\\SkyTouchApi\\DAL\\DAL_Section.cs",
+              "RelativeDocumentMoniker": "SkyTouchApi\\DAL\\DAL_Section.cs",
+              "ToolTip": "D:\\Ravindra\\SkyTouchApi\\SkyTouchApi\\DAL\\DAL_Section.cs",
+              "RelativeToolTip": "SkyTouchApi\\DAL\\DAL_Section.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAIAxwCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T10:36:54.81Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Student.cs",
+              "DocumentMoniker": "D:\\Ravindra\\SkyTouchApi\\SkyTouchApi\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "SkyTouchApi\\Models\\Student.cs",
+              "ToolTip": "D:\\Ravindra\\SkyTouchApi\\SkyTouchApi\\Models\\Student.cs",
+              "RelativeToolTip": "SkyTouchApi\\Models\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T10:29:38.369Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Section.cs",
+              "DocumentMoniker": "D:\\Ravindra\\SkyTouchApi\\SkyTouchApi\\Models\\Section.cs",
+              "RelativeDocumentMoniker": "SkyTouchApi\\Models\\Section.cs",
+              "ToolTip": "D:\\Ravindra\\SkyTouchApi\\SkyTouchApi\\Models\\Section.cs",
+              "RelativeToolTip": "SkyTouchApi\\Models\\Section.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAkAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T10:30:06.208Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ISectionRepository.cs",
+              "DocumentMoniker": "D:\\Ravindra\\SkyTouchApi\\SkyTouchApi\\Interfaces\\ISectionRepository.cs",
+              "RelativeDocumentMoniker": "SkyTouchApi\\Interfaces\\ISectionRepository.cs",
+              "ToolTip": "D:\\Ravindra\\SkyTouchApi\\SkyTouchApi\\Interfaces\\ISectionRepository.cs",
+              "RelativeToolTip": "SkyTouchApi\\Interfaces\\ISectionRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAgAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T10:28:36.631Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DbHelper.cs",
+              "DocumentMoniker": "D:\\Ravindra\\SkyTouchApi\\SkyTouchApi\\Models\\DbHelper.cs",
+              "RelativeDocumentMoniker": "SkyTouchApi\\Models\\DbHelper.cs",
+              "ToolTip": "D:\\Ravindra\\SkyTouchApi\\SkyTouchApi\\Models\\DbHelper.cs",
+              "RelativeToolTip": "SkyTouchApi\\Models\\DbHelper.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAADgvyUAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T01:44:26.125Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "LoginController.cs",
+              "DocumentMoniker": "D:\\Ravindra\\SkyTouchApi\\SkyTouchApi\\Controllers\\LoginController.cs",
+              "RelativeDocumentMoniker": "SkyTouchApi\\Controllers\\LoginController.cs",
+              "ToolTip": "D:\\Ravindra\\SkyTouchApi\\SkyTouchApi\\Controllers\\LoginController.cs",
+              "RelativeToolTip": "SkyTouchApi\\Controllers\\LoginController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T03:09:46.916Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\Ravindra\\SkyTouchApi\\SkyTouchApi\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "SkyTouchApi\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\Ravindra\\SkyTouchApi\\SkyTouchApi\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "SkyTouchApi\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAgwB0AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T18:30:34.803Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DAL_Menu.cs",
+              "DocumentMoniker": "D:\\Ravindra\\SkyTouchApi\\SkyTouchApi\\DAL\\DAL_Menu.cs",
+              "RelativeDocumentMoniker": "SkyTouchApi\\DAL\\DAL_Menu.cs",
+              "ToolTip": "D:\\Ravindra\\SkyTouchApi\\SkyTouchApi\\DAL\\DAL_Menu.cs",
+              "RelativeToolTip": "SkyTouchApi\\DAL\\DAL_Menu.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T16:19:26.288Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "JwtService.cs",
+              "DocumentMoniker": "D:\\Ravindra\\SkyTouchApi\\SkyTouchApi\\Models\\JwtService.cs",
+              "RelativeDocumentMoniker": "SkyTouchApi\\Models\\JwtService.cs",
+              "ToolTip": "D:\\Ravindra\\SkyTouchApi\\SkyTouchApi\\Models\\JwtService.cs",
+              "RelativeToolTip": "SkyTouchApi\\Models\\JwtService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T06:55:26.325Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "MenuController.cs",
+              "DocumentMoniker": "D:\\Ravindra\\SkyTouchApi\\SkyTouchApi\\Controllers\\MenuController.cs",
+              "RelativeDocumentMoniker": "SkyTouchApi\\Controllers\\MenuController.cs",
+              "ToolTip": "D:\\Ravindra\\SkyTouchApi\\SkyTouchApi\\Controllers\\MenuController.cs",
+              "RelativeToolTip": "SkyTouchApi\\Controllers\\MenuController.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAuwAwAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T16:19:50.772Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "LoginRequest.cs",
+              "DocumentMoniker": "D:\\Ravindra\\SkyTouchApi\\SkyTouchApi\\Models\\LoginRequest.cs",
+              "RelativeDocumentMoniker": "SkyTouchApi\\Models\\LoginRequest.cs",
+              "ToolTip": "D:\\Ravindra\\SkyTouchApi\\SkyTouchApi\\Models\\LoginRequest.cs",
+              "RelativeToolTip": "SkyTouchApi\\Models\\LoginRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T09:51:27.025Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AcademicYear.cs",
+              "DocumentMoniker": "D:\\Ravindra\\SkyTouchApi\\SkyTouchApi\\Models\\AcademicYear.cs",
+              "RelativeDocumentMoniker": "SkyTouchApi\\Models\\AcademicYear.cs",
+              "ToolTip": "D:\\Ravindra\\SkyTouchApi\\SkyTouchApi\\Models\\AcademicYear.cs",
+              "RelativeToolTip": "SkyTouchApi\\Models\\AcademicYear.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T17:06:24.822Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

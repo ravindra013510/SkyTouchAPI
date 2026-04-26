@@ -1,5 +1,5 @@
 ﻿using System.Data;
-using System.Data.SqlClient;
+using Microsoft.Data.SqlClient;
 
 namespace SkyTouchApi.Models
 {
@@ -12,6 +12,16 @@ namespace SkyTouchApi.Models
             _connectionString = configuration.GetConnectionString("SchoolDbConnection");
         }
 
+        
+        public DataTable ExecuteStoredProcedure1(string procName, SqlParameter[] parameters)
+        {
+
+
+            DataTable dt = new DataTable();
+          
+            return dt;
+
+        }
         public DataTable ExecuteStoredProcedure(string procName, SqlParameter[] parameters)
         {
             using (SqlConnection conn = new SqlConnection(_connectionString))
